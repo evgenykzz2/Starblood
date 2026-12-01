@@ -1,0 +1,147 @@
+{
+ "slug": "syn-buri",
+ "order": 3,
+ "title": "Сын бури",
+ "index": "knigi/syn-buri/index.md",
+ "pages": [
+  [
+   "Пролог",
+   "knigi/syn-buri/00-prolog.md"
+  ],
+  [
+   "Глава 1",
+   "knigi/syn-buri/01-glava-01.md"
+  ],
+  [
+   "Глава 2",
+   "knigi/syn-buri/02-glava-02.md"
+  ],
+  [
+   "Глава 3",
+   "knigi/syn-buri/03-glava-03.md"
+  ],
+  [
+   "Интерлюдия. Гай",
+   "knigi/syn-buri/04-interlyudiya-1.md"
+  ],
+  [
+   "Глава 4",
+   "knigi/syn-buri/05-glava-04.md"
+  ],
+  [
+   "Глава 5",
+   "knigi/syn-buri/06-glava-05.md"
+  ],
+  [
+   "Глава 6",
+   "knigi/syn-buri/07-glava-06.md"
+  ],
+  [
+   "Глава 7",
+   "knigi/syn-buri/08-glava-07.md"
+  ],
+  [
+   "Глава 8",
+   "knigi/syn-buri/09-glava-08.md"
+  ],
+  [
+   "Интерлюдия. Мать",
+   "knigi/syn-buri/10-interlyudiya-2.md"
+  ],
+  [
+   "Глава 9",
+   "knigi/syn-buri/11-glava-09.md"
+  ],
+  [
+   "Глава 10",
+   "knigi/syn-buri/12-glava-10.md"
+  ],
+  [
+   "Интерлюдия. Травинка",
+   "knigi/syn-buri/13-interlyudiya-3.md"
+  ],
+  [
+   "Глава 11",
+   "knigi/syn-buri/14-glava-11.md"
+  ],
+  [
+   "Глава 12",
+   "knigi/syn-buri/15-glava-12.md"
+  ],
+  [
+   "Глава 13",
+   "knigi/syn-buri/16-glava-13.md"
+  ],
+  [
+   "Интерлюдия. Кирк",
+   "knigi/syn-buri/17-interlyudiya-4.md"
+  ],
+  [
+   "Глава 14",
+   "knigi/syn-buri/18-glava-14.md"
+  ],
+  [
+   "Интерлюдия. Ждущий-у-Края",
+   "knigi/syn-buri/19-interlyudiya-5.md"
+  ],
+  [
+   "Глава 15",
+   "knigi/syn-buri/20-glava-15.md"
+  ],
+  [
+   "Глава 16",
+   "knigi/syn-buri/21-glava-16.md"
+  ],
+  [
+   "Глава 17",
+   "knigi/syn-buri/22-glava-17.md"
+  ],
+  [
+   "Глава 18",
+   "knigi/syn-buri/23-glava-18.md"
+  ],
+  [
+   "Глава 19",
+   "knigi/syn-buri/24-glava-19.md"
+  ],
+  [
+   "Глава 20",
+   "knigi/syn-buri/25-glava-20.md"
+  ],
+  [
+   "Глава 21",
+   "knigi/syn-buri/26-glava-21.md"
+  ],
+  [
+   "Глава 22",
+   "knigi/syn-buri/27-glava-22.md"
+  ],
+  [
+   "Глава 23",
+   "knigi/syn-buri/28-glava-23.md"
+  ],
+  [
+   "Глава 24",
+   "knigi/syn-buri/29-glava-24.md"
+  ],
+  [
+   "Глава 25",
+   "knigi/syn-buri/30-glava-25.md"
+  ],
+  [
+   "Интерлюдия. Кнут",
+   "knigi/syn-buri/31-interlyudiya-6.md"
+  ],
+  [
+   "Глава 26",
+   "knigi/syn-buri/32-glava-26.md"
+  ],
+  [
+   "Эпилог",
+   "knigi/syn-buri/33-epilog.md"
+  ]
+ ],
+ "subtitle": "Фанфик-продолжение «Бури моей» по циклу Романа Прокофьева «Звездная Кровь»",
+ "status": "Написан целиком: пролог, 26 глав, 6 интерлюдий и эпилог. Выверен: связность, канон, манера автора, юмор и чувства по канону, лексика, вычитка.",
+ "cover": false
+}
