@@ -1,0 +1,131 @@
+{
+ "slug": "skromnaya-obitel",
+ "order": 6,
+ "title": "Скромная обитель",
+ "index": "knigi/skromnaya-obitel/index.md",
+ "pages": [
+  [
+   "Пролог",
+   "knigi/skromnaya-obitel/00-prolog.md"
+  ],
+  [
+   "Глава 1",
+   "knigi/skromnaya-obitel/01-glava-01.md"
+  ],
+  [
+   "Глава 2",
+   "knigi/skromnaya-obitel/02-glava-02.md"
+  ],
+  [
+   "Глава 3",
+   "knigi/skromnaya-obitel/03-glava-03.md"
+  ],
+  [
+   "Интерлюдия. Осколок первый",
+   "knigi/skromnaya-obitel/04-interlyudiya-1.md"
+  ],
+  [
+   "Глава 4",
+   "knigi/skromnaya-obitel/05-glava-04.md"
+  ],
+  [
+   "Глава 5",
+   "knigi/skromnaya-obitel/06-glava-05.md"
+  ],
+  [
+   "Интерлюдия. Алтея",
+   "knigi/skromnaya-obitel/07-interlyudiya-2.md"
+  ],
+  [
+   "Глава 6",
+   "knigi/skromnaya-obitel/08-glava-06.md"
+  ],
+  [
+   "Глава 7",
+   "knigi/skromnaya-obitel/09-glava-07.md"
+  ],
+  [
+   "Глава 8",
+   "knigi/skromnaya-obitel/10-glava-08.md"
+  ],
+  [
+   "Интерлюдия. Осколок второй: что ищут",
+   "knigi/skromnaya-obitel/11-interlyudiya-3.md"
+  ],
+  [
+   "Глава 9",
+   "knigi/skromnaya-obitel/12-glava-09.md"
+  ],
+  [
+   "Глава 10",
+   "knigi/skromnaya-obitel/13-glava-10.md"
+  ],
+  [
+   "Глава 11",
+   "knigi/skromnaya-obitel/14-glava-11.md"
+  ],
+  [
+   "Глава 12",
+   "knigi/skromnaya-obitel/15-glava-12.md"
+  ],
+  [
+   "Глава 13",
+   "knigi/skromnaya-obitel/16-glava-13.md"
+  ],
+  [
+   "Интерлюдия. Осколок третий: Грань",
+   "knigi/skromnaya-obitel/17-interlyudiya-4.md"
+  ],
+  [
+   "Глава 14",
+   "knigi/skromnaya-obitel/18-glava-14.md"
+  ],
+  [
+   "Интерлюдия. Девы. Дорога",
+   "knigi/skromnaya-obitel/19-interlyudiya-5.md"
+  ],
+  [
+   "Глава 15",
+   "knigi/skromnaya-obitel/20-glava-15.md"
+  ],
+  [
+   "Интерлюдия. Аурим",
+   "knigi/skromnaya-obitel/21-interlyudiya-6.md"
+  ],
+  [
+   "Глава 16",
+   "knigi/skromnaya-obitel/22-glava-16.md"
+  ],
+  [
+   "Глава 17",
+   "knigi/skromnaya-obitel/23-glava-17.md"
+  ],
+  [
+   "Глава 18",
+   "knigi/skromnaya-obitel/24-glava-18.md"
+  ],
+  [
+   "Глава 19",
+   "knigi/skromnaya-obitel/25-glava-19.md"
+  ],
+  [
+   "Глава 20",
+   "knigi/skromnaya-obitel/26-glava-20.md"
+  ],
+  [
+   "Интерлюдия. Осколок четвертый: черная весть",
+   "knigi/skromnaya-obitel/27-interlyudiya-7.md"
+  ],
+  [
+   "Глава 21",
+   "knigi/skromnaya-obitel/28-glava-21.md"
+  ],
+  [
+   "Глава 22",
+   "knigi/skromnaya-obitel/29-glava-22.md"
+  ]
+ ],
+ "subtitle": "Рынок душ. Книга вторая. Фанфик-приквел по циклу Романа Прокофьева «Звездная Кровь»",
+ "status": "Написана целиком: пролог, 22 главы, 7 интерлюдий. Выверена: связность, канон (финал — точка стыка SK-02:1536), манера TB, юмор и чувства по канону, лексика, вычитка.",
+ "cover": false
+}
