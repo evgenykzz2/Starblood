@@ -1,0 +1,123 @@
+{
+ "slug": "serebryanye-usta",
+ "order": 5,
+ "title": "Серебряные уста",
+ "index": "knigi/serebryanye-usta/index.md",
+ "pages": [
+  [
+   "Пролог",
+   "knigi/serebryanye-usta/00-prolog.md"
+  ],
+  [
+   "Глава 1",
+   "knigi/serebryanye-usta/01-glava-01.md"
+  ],
+  [
+   "Глава 2",
+   "knigi/serebryanye-usta/02-glava-02.md"
+  ],
+  [
+   "Глава 3",
+   "knigi/serebryanye-usta/03-glava-03.md"
+  ],
+  [
+   "Интерлюдия. Одна Монета",
+   "knigi/serebryanye-usta/04-interlyudiya-1.md"
+  ],
+  [
+   "Глава 4",
+   "knigi/serebryanye-usta/05-glava-04.md"
+  ],
+  [
+   "Глава 5",
+   "knigi/serebryanye-usta/06-glava-05.md"
+  ],
+  [
+   "Глава 6",
+   "knigi/serebryanye-usta/07-glava-06.md"
+  ],
+  [
+   "Глава 7",
+   "knigi/serebryanye-usta/08-glava-07.md"
+  ],
+  [
+   "Глава 8",
+   "knigi/serebryanye-usta/09-glava-08.md"
+  ],
+  [
+   "Глава 9",
+   "knigi/serebryanye-usta/10-glava-09.md"
+  ],
+  [
+   "Глава 10",
+   "knigi/serebryanye-usta/11-glava-10.md"
+  ],
+  [
+   "Глава 11",
+   "knigi/serebryanye-usta/12-glava-11.md"
+  ],
+  [
+   "Глава 12",
+   "knigi/serebryanye-usta/13-glava-12.md"
+  ],
+  [
+   "Интерлюдия. Купчая",
+   "knigi/serebryanye-usta/14-interlyudiya-2.md"
+  ],
+  [
+   "Глава 13",
+   "knigi/serebryanye-usta/15-glava-13.md"
+  ],
+  [
+   "Глава 14",
+   "knigi/serebryanye-usta/16-glava-14.md"
+  ],
+  [
+   "Глава 15",
+   "knigi/serebryanye-usta/17-glava-15.md"
+  ],
+  [
+   "Глава 16",
+   "knigi/serebryanye-usta/18-glava-16.md"
+  ],
+  [
+   "Глава 17",
+   "knigi/serebryanye-usta/19-glava-17.md"
+  ],
+  [
+   "Глава 18",
+   "knigi/serebryanye-usta/20-glava-18.md"
+  ],
+  [
+   "Глава 19",
+   "knigi/serebryanye-usta/21-glava-19.md"
+  ],
+  [
+   "Глава 20",
+   "knigi/serebryanye-usta/22-glava-20.md"
+  ],
+  [
+   "Интерлюдия. Щит",
+   "knigi/serebryanye-usta/23-interlyudiya-3.md"
+  ],
+  [
+   "Глава 21",
+   "knigi/serebryanye-usta/24-glava-21.md"
+  ],
+  [
+   "Интерлюдия. Камень",
+   "knigi/serebryanye-usta/25-interlyudiya-4.md"
+  ],
+  [
+   "Глава 22",
+   "knigi/serebryanye-usta/26-glava-22.md"
+  ],
+  [
+   "Эпилог",
+   "knigi/serebryanye-usta/27-epilog.md"
+  ]
+ ],
+ "subtitle": "Рынок душ. Книга первая. Фанфик-приквел по циклам Романа Прокофьева «Звездная Кровь» и «Тысяча Братьев»",
+ "status": "Написана целиком: пролог, 22 главы, 4 интерлюдии и эпилог. Выверена: связность, канон (финал — точка стыка SK-05:1105), манера TB, юмор и чувства по канону, лексика, вычитка.",
+ "cover": false
+}
