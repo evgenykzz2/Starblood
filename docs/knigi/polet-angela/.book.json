@@ -1,0 +1,131 @@
+{
+ "slug": "polet-angela",
+ "order": 7,
+ "title": "Полет Ангела",
+ "index": "knigi/polet-angela/index.md",
+ "pages": [
+  [
+   "Пролог",
+   "knigi/polet-angela/00-prolog.md"
+  ],
+  [
+   "Глава 1",
+   "knigi/polet-angela/01-glava-01.md"
+  ],
+  [
+   "Глава 2",
+   "knigi/polet-angela/02-glava-02.md"
+  ],
+  [
+   "Глава 3",
+   "knigi/polet-angela/03-glava-03.md"
+  ],
+  [
+   "Интерлюдия. Карточка первая",
+   "knigi/polet-angela/04-interlyudiya-1.md"
+  ],
+  [
+   "Глава 4",
+   "knigi/polet-angela/05-glava-04.md"
+  ],
+  [
+   "Глава 5",
+   "knigi/polet-angela/06-glava-05.md"
+  ],
+  [
+   "Глава 6",
+   "knigi/polet-angela/07-glava-06.md"
+  ],
+  [
+   "Глава 7",
+   "knigi/polet-angela/08-glava-07.md"
+  ],
+  [
+   "Интерлюдия. Карточка вторая",
+   "knigi/polet-angela/09-interlyudiya-2.md"
+  ],
+  [
+   "Глава 8",
+   "knigi/polet-angela/10-glava-08.md"
+  ],
+  [
+   "Глава 9",
+   "knigi/polet-angela/11-glava-09.md"
+  ],
+  [
+   "Глава 10",
+   "knigi/polet-angela/12-glava-10.md"
+  ],
+  [
+   "Глава 11",
+   "knigi/polet-angela/13-glava-11.md"
+  ],
+  [
+   "Интерлюдия. Карточка третья",
+   "knigi/polet-angela/14-interlyudiya-3.md"
+  ],
+  [
+   "Глава 12",
+   "knigi/polet-angela/15-glava-12.md"
+  ],
+  [
+   "Интерлюдия. Карточка четвертая",
+   "knigi/polet-angela/16-interlyudiya-4.md"
+  ],
+  [
+   "Глава 13",
+   "knigi/polet-angela/17-glava-13.md"
+  ],
+  [
+   "Глава 14",
+   "knigi/polet-angela/18-glava-14.md"
+  ],
+  [
+   "Глава 15",
+   "knigi/polet-angela/19-glava-15.md"
+  ],
+  [
+   "Глава 16",
+   "knigi/polet-angela/20-glava-16.md"
+  ],
+  [
+   "Глава 17",
+   "knigi/polet-angela/21-glava-17.md"
+  ],
+  [
+   "Глава 18",
+   "knigi/polet-angela/22-glava-18.md"
+  ],
+  [
+   "Глава 19",
+   "knigi/polet-angela/23-glava-19.md"
+  ],
+  [
+   "Глава 20",
+   "knigi/polet-angela/24-glava-20.md"
+  ],
+  [
+   "Глава 21",
+   "knigi/polet-angela/25-glava-21.md"
+  ],
+  [
+   "Глава 22",
+   "knigi/polet-angela/26-glava-22.md"
+  ],
+  [
+   "Интерлюдия. Карточка пятая",
+   "knigi/polet-angela/27-interlyudiya-5.md"
+  ],
+  [
+   "Глава 23",
+   "knigi/polet-angela/28-glava-23.md"
+  ],
+  [
+   "Эпилог",
+   "knigi/polet-angela/29-epilog.md"
+  ]
+ ],
+ "subtitle": "Рынок душ. Книга третья. Фанфик-приквел по циклу Романа Прокофьева «Звездная Кровь»",
+ "status": "Написана целиком: пролог, 23 главы, 5 интерлюдий и эпилог. Выверена: связность, канон (финал — точка стыка SK-09:1548), манера TB, юмор и черный юмор по канону, лексика, вычитка.",
+ "cover": false
+}
