@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Иллиумовый Бурильщик">
+<defs><radialGradient id="bg-illiumovyy-burilschik" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#1d1a2e"/><stop offset="1" stop-color="#07060d"/></radialGradient>
+<filter id="gl-illiumovyy-burilschik" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<circle cx="64" cy="64" r="60" fill="url(#bg-illiumovyy-burilschik)" stroke="#d8a43a" stroke-width="3.5"/>
+<circle cx="64" cy="64" r="53" fill="none" stroke="#d8a43a" stroke-width="1" opacity=".7"/>
+<path d="M114.0 64.9 L110.0 64.8 M109.3 85.1 L105.7 83.4 M96.8 101.7 L94.2 98.7 M78.6 111.8 L76.3 104.2 M57.9 113.6 L58.4 109.7 M38.2 106.9 L40.3 103.4 M23.0 92.7 L26.3 90.4 M14.9 73.5 L18.8 72.8 M15.3 52.8 L19.2 53.7 M24.1 33.9 L27.3 36.3 M39.8 20.3 L41.7 23.8 M59.6 14.2 L60.3 22.2 M80.3 16.7 L79.0 20.5 M98.1 27.4 L95.4 30.4 M110.0 44.5 L106.3 46.0" stroke="#d8a43a" stroke-width="1.6" opacity=".9"/>
+<g fill="none" stroke="#ffd36a" color="#ffd36a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#gl-illiumovyy-burilschik)"><g transform="translate(58 70) scale(0.8) translate(-64 -64)"><path d="M26 50 L80 50 Q94 50 92 38 Q88 28 78 34 M26 66 L92 66 M26 82 L70 82 Q84 82 82 94 Q78 104 68 98"/></g><g stroke-width="7.5"><g transform="translate(93 35) scale(0.36) translate(-64 -64)"><path d="M64 102 L64 58 M64 76 L48 64 M64 70 L80 58"/><circle cx="64" cy="44" r="20"/></g></g></g>
+<path d="M64 108 L71 120 L57 120 Z" fill="#d8a43a"/>
+</svg>

@@ -261,7 +261,7 @@
 
 </div>
 
-## Золото <small>(18)</small>
+## Золото <small>(19)</small>
 
 <div class="rune-grid" markdown>
 
@@ -278,6 +278,14 @@
 ![Великая Руна Усиления](../assets/runy/velikaya-runa-usileniya.svg){ .rune-ico-lg loading=lazy title="Используется для усиления основного эффекта других Рун. Столь ценным ресурсом вселенец мгновенно воспользовался самостоятельно — вложив Усиление в Руну Живых Цепей. Других вариантов, по сути, и не было. Небесный Ястреб и так прокачан до предела, ну а усиливать Азимандию — сомнительная идея, хотя оче" }
 <span class="rune-name">Великая Руна Усиления</span>
 <span class="rune-meta">Руна-Свойство · ЗК-5, Глава 14</span>
+
+</div>
+
+<div class="rune-item" markdown>
+
+![Иллиумовый Бурильщик](../assets/runy/illiumovyy-burilschik.svg){ .rune-ico-lg loading=lazy title="Внутри заключен Бурильщик, древний экзо-механизм Созидающих, предназначенный для прокладки тоннелей в глубинных горизонтах. Практически неуничтожим, способен пройти сквозь любой материал вплоть до небесного ранга. Активные способности: «Бур», «Глубинное Зрение», «Драйв-пульсация»." }
+<span class="rune-name">Иллиумовый Бурильщик</span>
+<span class="rune-meta">Руна-Существо · ЗК-12, Глава 7</span>
 
 </div>
 
@@ -1215,7 +1223,7 @@
 
 <div class="rune-item" markdown>
 
-![Руна Времени](../assets/runy/runa-vremeni.svg){ .rune-ico-lg loading=lazy title="Упоминаний в тексте: 3" }
+![Руна Времени](../assets/runy/runa-vremeni.svg){ .rune-ico-lg loading=lazy title="Упоминаний в тексте: 4" }
 <span class="rune-name">Руна Времени</span>
 <span class="rune-meta">ЗК-8, Глава 9, стр. 896</span>
 
@@ -1295,7 +1303,7 @@
 
 <div class="rune-item" markdown>
 
-![Руна Забвения](../assets/runy/runa-zabveniya.svg){ .rune-ico-lg loading=lazy title="Упоминаний в тексте: 22" }
+![Руна Забвения](../assets/runy/runa-zabveniya.svg){ .rune-ico-lg loading=lazy title="Упоминаний в тексте: 23" }
 <span class="rune-name">Руна Забвения</span>
 <span class="rune-meta">ЗК-3, Глава 16, стр. 1467</span>
 
